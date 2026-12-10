@@ -2,14 +2,29 @@
 
 
 	import { theme } from '#stores/theme.js';
+	import { browser } from '$app/env';
 	import { onMount } from 'svelte';
 
-	let {  handleSwitch = false } = $props();
+	let { member = false, handleSwitch = false } = $props();
 
 	let themes = [
+		{ title: '🎾 Tennis', theme: 'tennis' },
+		{ title: '🧱 Brick', theme: 'brick' },
+		{ title: '🪟 Windows', theme: 'windows' },
+		{ title: '🇼 Word', theme: 'word' },
+		{ title: 'Ⓜ️ Metro', theme: 'metro' },
+		{ title: '✉️ Letter', theme: 'letter' },
+		{ title: '🪭  Luxe', theme: 'luxe' },
+		{ title: '🚲 Bicycle', theme: 'bicycle' },
 		{ title: '🌚  Dark', theme: 'dark' },
 		{ title: '🌝  Light', theme: 'light' }
 	];
+
+	let themeOptions = $derived.by(() => {
+		return member
+			? themes
+			: themes.filter((a) => a.theme === 'dark' | a.theme === 'light');
+	});
 
 	let selectedTheme = $state();
 	onMount(() => {
@@ -31,7 +46,6 @@
 		}
 	}
 </script>
-
 <div class="m-1 sm:m-2 flex flex-col p-2 gap-2">
 	<span class="text-md">Select Theme</span>
 	{#key $theme}
