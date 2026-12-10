@@ -78,7 +78,7 @@
 @custom-variant light (&:where([data-theme=light], [data-theme=light] *));
 
 @layer base {
-   [data-theme='dark'] {
+   [data-theme='dark' ] {
         --theme-color-primary: oklch(0.6869 0.13965 231.7229);
         --theme-color-accent: oklch(0.7887 0.166297 75.1307);
         --theme-color-neutral: oklch(1 0 0);
@@ -90,6 +90,21 @@
         --theme-color-warning: oklch(0.8344 0.1656 86.91);
         --theme-color-error: oklch(0.6941 0.1666 13.41);
     }
+
+       [data-theme='default' ] {
+        --theme-color-primary: oklch(0.6869 0.13965 231.7229);
+        --theme-color-accent: oklch(0.7887 0.166297 75.1307);
+        --theme-color-neutral: oklch(1 0 0);
+        --theme-color-hover: oklch(0.6864 0.0137 196.84);
+        --theme-color-info: oklch(0.253 0.063 257.62);
+        --theme-color-base: oklch(0.213 0.063 257.62);
+        --theme-color-secondary: oklch(0.6869 0.13965 231.7229);
+        --theme-color-success: oklch(0.4009 0.0638 182.86);
+        --theme-color-warning: oklch(0.8344 0.1656 86.91);
+        --theme-color-error: oklch(0.6941 0.1666 13.41);
+    }
+
+
 
 
     [data-theme='light'] {
