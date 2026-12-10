@@ -1,12 +1,40 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
-@plugin "daisyui" {
-    themes: light --default, dark --prefersdark;
-}
+@plugin "daisyui";
 
-@theme {
+/*
+  The default border color has changed to `currentColor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+
+@theme inline {
     --font-sans: "geist", sans-serif;
     --font-serif: "Hanuman Variable", sans-serif;
+
+	--color-primary: var(--theme-color-primary);
+	--color-secondary: var(--theme-color-secondary);
+	--color-accent: var(--theme-color-accent);
+	--color-neutral: var(--theme-color-neutral);
+	--color-board: var(--theme-color-board);
+	--color-board-border: var(--theme-color-board-border);
+	--color-tile: var(--theme-color-tile);
+	--color-tile-font-multiplier: var(--theme-color-tile-font-multiplier);
+	--color-board-font: var(--theme-color-board-font);
+	--color-tile-font: var(--theme-color-tile-font);
+	--color-double-letter: var(--theme-color-double-letter);
+	--color-triple-letter: var(--theme-color-triple-letter);
+	--color-double-word: var(--theme-color-double-word);
+	--color-triple-word: var(--theme-color-triple-word);
+	/* --color-hover: var(--theme-color-hover);
+	--color-info: oklch(70% 0.2 220);
+	--color-base-button: var(--theme-color-base-button);
+	--color-success: 'var(--theme-color-success);
+	--color-warning: var(--theme-color-warning);
+	--color-error: var(--theme-color-error); */
 }
 
 @layer components {
@@ -46,49 +74,38 @@
     } */
 
 
-@plugin "daisyui/theme" {
-    name: "dark";
-    default: false;
-    /* set as default */
-    prefersdark: true;
-    /* set as default dark mode (prefers-color-scheme:dark) */
-    color-scheme: dark;
-    /* color of browser-provided UI */
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@custom-variant light (&:where([data-theme=light], [data-theme=light] *));
 
-    --color-primary: oklch(0.6869 0.13965 231.7229);
-    --color-accent: oklch(0.7887 0.166297 75.1307);
-    --color-neutral: oklch(1 0 0);
-    --color-hover: oklch(0.6864 0.0137 196.84);
-    --color-info: oklch(0.253 0.063 257.62);
-    --color-base: oklch(0.213 0.063 257.62);
-    --color-secondary: oklch(0.6869 0.13965 231.7229);
-    --color-success: oklch(0.4009 0.0638 182.86);
-    --color-warning: oklch(0.8344 0.1656 86.91);
-    --color-error: oklch(0.6941 0.1666 13.41);
+@layer base {
+   [data-theme='dark'] {
+        --theme-color-primary: oklch(0.6869 0.13965 231.7229);
+        --theme-color-accent: oklch(0.7887 0.166297 75.1307);
+        --theme-color-neutral: oklch(1 0 0);
+        --theme-color-hover: oklch(0.6864 0.0137 196.84);
+        --theme-color-info: oklch(0.253 0.063 257.62);
+        --theme-color-base: oklch(0.213 0.063 257.62);
+        --theme-color-secondary: oklch(0.6869 0.13965 231.7229);
+        --theme-color-success: oklch(0.4009 0.0638 182.86);
+        --theme-color-warning: oklch(0.8344 0.1656 86.91);
+        --theme-color-error: oklch(0.6941 0.1666 13.41);
+    }
+
+
+    [data-theme='light'] {
+        --theme-color-primary: oklch(0.7887 0.166297 75.1307);
+        --theme-color-accent: oklch(0.6869 0.13965 231.7229);
+        --theme-color-neutral: oklch(0.253 0.063 257.62);
+        --theme-color-hover: oklch(0.9431 0 0);
+        --theme-color-info: oklch(0.9475 0.0104 174.27);
+        --theme-color-base: oklch(0.9875 0.0104 174.27);
+        --theme-color-secondary: oklch(0.7887 0.166297 75.1307);
+        --theme-color-success: oklch(0.8242 0.1614 167.39);
+        --theme-color-warning: oklch(0.8318 0.1433 85.33);
+        --theme-color-error: oklch(0.6814 0.1626 21.47);
+    }
+
 }
-
-
-@plugin "daisyui/theme" {
-    name: "light";
-    default: true;
-    /* set as default */
-    prefersdark: false;
-    /* set as default dark mode (prefers-color-scheme:dark) */
-    color-scheme: light;
-    /* color of browser-provided UI */
-
-    --color-primary: oklch(0.7887 0.166297 75.1307);
-    --color-accent: oklch(0.6869 0.13965 231.7229);
-    --color-neutral: oklch(0.253 0.063 257.62);
-    --color-hover: oklch(0.9431 0 0);
-    --color-info: oklch(0.9475 0.0104 174.27);
-    --color-base: oklch(0.9875 0.0104 174.27);
-    --color-secondary: oklch(0.7887 0.166297 75.1307);
-    --color-success: oklch(0.8242 0.1614 167.39);
-    --color-warning: oklch(0.8318 0.1433 85.33);
-    --color-error: oklch(0.6814 0.1626 21.47);
-}
-
 @layer base {
 
     h1 {

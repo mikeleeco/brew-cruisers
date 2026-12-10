@@ -1,11 +1,11 @@
 <script>
-  import ColumnLayout from "$components/ui/ColumnLayout.svelte";
+  import ColumnLayout from "#components/ui/ColumnLayout.svelte";
   import Icon from "@iconify/svelte";
-  import Seo from "$lib/components/utils/Seo.svelte";
-  import Footer from "$components/ui/Footer.svelte";
-  import { rides } from "$components/data/rides";
-  import { games } from "$components/data/games";
-  import RideInfo from "$components/ui/RideInfo.svelte";
+  import Seo from "#components/utils/Seo.svelte";
+  import Footer from "#components/ui/Footer.svelte";
+  import { rides } from "#components/data/rides";
+  import { games } from "#components/data/games";
+  import RideInfo from "#components/ui/RideInfo.svelte";
   import { format, differenceInDays } from "date-fns";
   let today = new Date();
 

@@ -1,3 +1,12 @@
+import adapter from "@sveltejs/adapter-netlify";
+
+// shifted to static for use on github pages https://kit.svelte.dev/docs/adapters
+// shifted to netlify after fail https://github.com/mikeleeco/mikeleeco.github.com/pull/5
+// import adapter from '@sveltejs/adapter-static';
+import { mdsvex } from "mdsvex";
+
+import { mdsvexConfig } from "./mdsvex.config.js";
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 import tailwindcss from '@tailwindcss/vite';
@@ -5,6 +14,10 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
     plugins: [
         tailwindcss(),
-        sveltekit(),
-    ],
+        sveltekit({
+        extensions: [".svelte", ...mdsvexConfig.extensions],
+            preprocess: [mdsvex(mdsvexConfig), vitePreprocess()],
+            adapter: adapter()
+        })
+    ]
 });

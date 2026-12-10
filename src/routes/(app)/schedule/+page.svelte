@@ -1,8 +1,8 @@
 <script>
-	import { games } from '$components/data/games';
-	import ColumnLayout from '$components/ui/ColumnLayout.svelte';
+	import { games } from '#lib/components/data/games';
+	import ColumnLayout from '#lib/components/ui/ColumnLayout.svelte';
 	import Icon from '@iconify/svelte';
-	import Seo from '$lib/components/utils/Seo.svelte';
+	import Seo from '#lib/components/utils/Seo.svelte';
 </script>
 
 <Seo title="Brew Cruisers Schedule"/>

@@ -20,6 +20,6 @@
   }
 </style>
 
-  <div class="text-neutral bg-info font-serif">
+  <div class="text-bg-(--theme-color-neutral) bg-(--theme-color-info) font-serif">
     {@render children?.()}
   </div>

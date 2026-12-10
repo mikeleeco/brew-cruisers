@@ -19,7 +19,7 @@
 	<!-- <link href="./output.css" rel="stylesheet"> -->
 	<script async crossorigin="anonymous">
 		var selectedTheme = localStorage.getItem('theme');
-		import { theme } from '$stores/theme.js';
+		import { theme } from '#lib/stores/theme.js';
 
 		if (selectedTheme) {
 			document.documentElement.setAttribute('data-theme', selectedTheme);

@@ -1,8 +1,8 @@
 <script>
-	import Nav from "$components/ui/Nav.svelte";
-	import { links } from "$components/data/navLinks";
-	import { theme } from "$stores/theme.js";
-	import Footer from "$components/ui/Footer.svelte";
+	import Nav from "#components/ui/Nav.svelte";
+	import { links } from "#components/data/navLinks.js";
+	import { theme } from "#stores/theme.js";
+	import Footer from "#components/ui/Footer.svelte";
 	</script>
 
 <!-- <Seo title={$page.url.pathname} /> -->
@@ -11,7 +11,7 @@
 {#snippet leftLogo()}
 
 <a
-		data-sveltekit-preload-data="off"
+		data-sveltekit-preload-data="false"
 		class="font-semibold text-neutral hover:text-accent text-xl hover:bg-[--hover] border-2 border-transparent w-25"
 		href="/"
 	>
