@@ -48,8 +48,18 @@ September 12th
 
 📷: Milwaukee Journal photo by William Meyer
 
-The final Brew Cruisers ride of 2026 is this Friday, September 12th!
+The final Brew Cruisers ride of 2026 is one week away - Friday, September 11th. And this time we're grilling!! Clay (@coastal.grove) will be roasting some sausages in the lot pre-ride upon our arrival. If you'd like to contribute items for the grill we kindly ask you to arrive at the Tailgate Haus before 530 so we can get things prepped pre-game. The grill will be hot starting around 5pm. And as always bring along any snacks or drinks you wish to share!
 
 Bring your bike, a lock, and lights for the ride. Gather at the Great Roundabout of Walkers Point at 5:25pm. Roll out at 5:40pm and tailgate at the Tailgate Haus around 6pm. First pitch at 6:40pm
 
 #bikemke #mkebke #bike #milwaukee #brewers
+
+Tailgate Info
+
+Ride group will leave Canal and 6th St around 4:15pm to prep the tailgate
+
+Grilling starts around 5pm
+
+If you'd like to bring grill items please arrive at the Tailgate Haus before 530 to prepare pre-game
+
+Ride group will leave traffic circle at 5:40pm and arrive at Tailgate Haus at 6pm
