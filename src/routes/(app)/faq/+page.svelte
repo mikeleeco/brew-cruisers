@@ -1,10 +1,10 @@
 <script>
-  import ContainerLayout from "$components/ui/ContainerLayout.svelte";
+  import ContainerLayout from "#components/ui/ContainerLayout.svelte";
   import Icon from "@iconify/svelte";
-  import Seo from "$lib/components/utils/Seo.svelte";
-  import Footer from "$components/ui/Footer.svelte";
+  import Seo from "#components/utils/Seo.svelte";
+  import Footer from "#components/ui/Footer.svelte";
 
-  import { rides } from "$components/data/rides";
+  import { rides } from "#components/data/rides";
   import { format, differenceInDays } from "date-fns";
   let today = new Date();
 

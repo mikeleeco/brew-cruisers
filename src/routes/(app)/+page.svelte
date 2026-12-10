@@ -1,8 +1,8 @@
 <script>
-  import ContainerLayout from "$components/ui/ContainerLayout.svelte";
-  import { games } from "$components/data/games";
+  import ContainerLayout from "#components/ui/ContainerLayout.svelte";
+  import { games } from "#components/data/games";
   import Icon from "@iconify/svelte";
-  import Seo from "$lib/components/utils/Seo.svelte";
+  import Seo from "#components/utils/Seo.svelte";
   
 </script>
 <Seo />

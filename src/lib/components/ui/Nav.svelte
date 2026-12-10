@@ -5,7 +5,7 @@
 	import ThemeChanger from "./ThemeChanger.svelte";
 </script>
 
-<div class={`navbar bg-info border-b-5  h-20 ${classNames}`}>
+<div class={`navbar bg-(--theme-color-info) border-b-5  h-20 ${classNames}`}>
 	<div class="navbar-start">
 		
 
@@ -33,7 +33,7 @@
 				</label>
 				<ul
 					tabindex="-1"
-					class=" dropdown-content mt-3 z-[1] p-2 shadow bg-info border-2 border-primary rounded w-48"
+					class=" dropdown-content mt-3 z-[1] p-2 shadow bg-(--theme-color-info) border-2 border-primary rounded w-48"
 				>
 					{#if links}
 						{#each links as item}
